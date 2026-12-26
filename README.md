@@ -1,5 +1,10 @@
 # My Desktop Planner
 
+![Java 19](https://img.shields.io/badge/Java%2019-ED8B00?logo=openjdk&logoColor=white)
+![JavaFX 19](https://img.shields.io/badge/JavaFX%2019-1B6AC6)
+![Maven](https://img.shields.io/badge/Maven-C71A36?logo=apachemaven&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 A desktop application for organizing your time, built with **Java** and **JavaFX**.
 
 ## Overview
@@ -68,3 +73,7 @@ mvnw.cmd clean javafx:run
 
 - Abdelkebir Achraf
 - Chamel Nadir Bouacha
+
+## License
+
+[MIT](LICENSE)
